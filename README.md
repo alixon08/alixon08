@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Salom,%20men%20Alixon!&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Frontend%20Developer%20%C2%B7%20AI%20Video%20Creator&descSize=18&descAlignY=58&descColor=38BDF8" width="100%" alt="Alixon — Frontend Developer va AI Video Creator" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Salom,%20men%20Alixon!&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Frontend%20Developer%20%C2%B7%20AI%20Video%20Creator&descSize=18&descAlignY=58&descColor=38BDF8" width="100%" alt="Alixon — Frontend Developer, Vibe Coder va AI Video Creator" />
 </div>
  
 <p align="center">
